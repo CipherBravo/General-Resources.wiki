@@ -264,48 +264,106 @@ INTERNATIONAL UNITED NATIONS
 
 ## Standard Missile
 
-### MSL  [AIM-9L Sidewinder] [EF2000] [JAS-39E]
-* 
-* 
+### MSL  [AIM-9L Sidewinder]
+* EF2000
+* JAS-39E
 
-### MSL  [AAM-3] [F-2A] [F-2A SK] [F-15J]
-* 
-* 
-### MSL  [MICA-IR] [Mirage 2000-5] [Rafale M]
-### MSL  [SW-9X] [ASF-X]
+### MSL  [AAM-3]
+* F-2A
+* F-2A SK
+* F-15J
+
+### MSL  [MICA-IR]
+* Mirage 2000-5
+* Rafale M
+
+### MSL  [SW-9X]
+* ASF-X
+
+### MSTM [IRIS-T]
+* XFA-27
 
 ## Air-to-Air Missile
 
-### 4AAM [MICA-EM] [Mirage 2000-5]
-### 6AAM [AIM-20C AMRAAM] [JAS-39E]
-### 6AAM [AAM-4B] [ASF-X]
-### HCAA [AIM-20C AMRAAM] [EF2000]
-### HCAA [MICA-EM] [Rafale M]
-### HCAA [AAM-4B] [F-15J]
-### HVAA [AIM-7 Sparrow] [F-2A]
-### LAAM [Meteor] [EF2000] [Rafale M]
-### QAAM [AAM-5] [F-15J]
-### SAAM [AIM-7 Sparrow] F-15J]
-### SASM [AIM-132 ASRAAM] [JAS-39E]
+### 4AAM [MICA-EM]
+* Mirage 2000-5
+
+### 6AAM [AIM-20C AMRAAM]
+* JAS-39E
+
+### 6AAM [AAM-4B]
+* ASF-X
+
+### HCAA [AIM-20C AMRAAM]
+* EF2000
+
+### HCAA [MICA-EM]
+* Rafale M
+
+### HCAA [AAM-4B]
+* F-15J
+
+### HVAA [AIM-7 Sparrow]
+* F-2A
+
+### LAAM [Meteor]
+* EF2000
+* Rafale M
+
+### QAAM [AAM-5]
+* F-15J
+
+### SAAM [AIM-7 Sparrow]
+* F-15J
+
+### SASM [AIM-132 ASRAAM]
+* JAS-39E
 
 ## Air-to-Ground Missile
 
-### 8AGM [Brimstone] [EF2000]
-### LACM [SCALP-EG] [Rafale M]
-### LAGM [KEPD 350] [JAS-39E]
-### LASM [ASM-2] [F-2A]
-### LASM [ASM-3] [F-2A SK]
-### LASM [XASM-4] [ASF-X]
+### 8AGM [Brimstone]
+* EF2000
+
+### LACM [SCALP-EG]
+* Rafale M
+
+### LAGM [KEPD 350]
+* JAS-39E
+
+### LASM [ASM-2]
+* F-2A
+
+### LASM [ASM-3]
+* F-2A SK
+
+### LASM [XASM-4]
+* ASF-X
 
 ## Bomb/Rocket
 
-### GPB  [BGL-1000] [Mirage 2000-5]
-### RKT  [JM151] [F-2A] [ASF-X]
+### GPB  [BGL-1000]
+* Mirage 2000-5
+
+### RKT  [JM151]
+* F-2A
+* ASF-X
+
+### SOD  [AGM-154A JSOW]
+* XFA-27
 
 ## Special
 
-### ADMM [Inferno] [CFA-44]
-### EML  [Purgatorio] [CFA-44]
-### IEWS [Cocytus] [CFA-44]
-### IEWS [AN/ALQ-184] [XFA-27]
-### IEWS [AN/ALQ-131(V)] [F-2A SK]
+### ADMM [Inferno]
+* CFA-44
+
+### EML  [Purgatorio]
+* CFA-44
+
+### IEWS [Cocytus]
+* CFA-44
+
+### IEWS [AN/ALQ-184]
+* XFA-27
+
+### IEWS [AN/ALQ-131(V)]
+* F-2A SK
