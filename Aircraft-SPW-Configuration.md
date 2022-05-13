@@ -195,7 +195,7 @@
 2. SAAM [26]
 3. QAAM [12]
 
-### Gripen E
+### JAS-39E Gripen E
 1. 6AAM [36]
 2. SASM [18]
 3. LACM [18]
@@ -217,7 +217,7 @@
 2. LACM [16]
 3. LAAM [30]
 
-### Typhoon
+### EF2000 Typhoon
 1. LAAM [30]
 2. 8AGM [24]
 3. HCAA [60]
