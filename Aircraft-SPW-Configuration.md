@@ -176,7 +176,7 @@
 2. LASM [24]
 3. EML  [30]
 
-# International United Nation [0/5/3/2]
+# INTERNATIONAL UNITED NATIONS [0/5/3/2]
 
 ## Medium Tier Aircraft [5]
 
