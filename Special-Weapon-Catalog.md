@@ -5,8 +5,13 @@
 ## Gun
 
 ### GUN  [M61 Vulcan]
-### GUN  [GAU-8 Avenger] [A-10C]
-### GUN  [GiL-30] [ADFX-01]
+* All except A-10C
+
+### GUN  [GAU-8 Avenger]
+* A-10C
+
+### GUN  [GiL-30]
+* ADFX-01
 
 ## Standard Missile
 
