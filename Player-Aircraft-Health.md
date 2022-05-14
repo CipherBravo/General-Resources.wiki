@@ -16,3 +16,15 @@
 
 ### Su-57
 `MaxHealth                    134 -> 160`
+
+### ADF-01
+`MaxHealth                    143 -> 200`
+
+### ADFX-01
+`MaxHealth                    143 -> 200`
+
+### X-02S
+`MaxHealth                    143 -> 200`
+
+### CFA-44
+`MaxHealth                    143 -> 200`
