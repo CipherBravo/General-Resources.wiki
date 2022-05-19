@@ -59,17 +59,17 @@ MaxLoadedCount                                           2 -> 6
 MOBILITY
 InitialSpeed                                      277,7778 -> 0
 LoadTime                                                15 -> 10
+SpawnAngleLimit                                         60 -> 100
 
 LOCKON
 LockonAngle                                           22,5 -> 12,5
 LockonRange                                          25000 -> 50000
-SpawnAngleLimit                                         60 -> 100
 SelectionAssistAngle                                     0 -> 10
 SelectionAssistRange                                     0 -> 50000
-SelectionAssistType                                        -> ESelectionAssistType::SEMI_ACTIVE
+SelectionAssistType                                        -> SEMI_ACTIVE
 
 HOMING
-HomingType                                                 -> EHomingType::SEMI_ACTIVE
+HomingType                                                 -> SEMI_ACTIVE
 
 COLLISION
 OnCollisionParticles                       FX_Concrete_L01 -> FX_GroundImpact_mop
@@ -78,4 +78,33 @@ OnConcreteCollisionParticle                FX_Concrete_L01 -> FX_B_Buster_Explos
 OnGlassCollisionParticle                   FX_Concrete_L01 -> FX_B_Buster_Explosion_Miss00
 OnGroundCollisionParticle                    FX_Ground_L01 -> FX_B_Buster_Explosion_Miss00
 OnIceCollisionParticle                      FX_Iceberg_L01 -> FX_B_Buster_Explosion_Miss00
+```
+
+### FAEB (BLU-96)
+```
+DAMAGE
+Damage                                                  67 -> 800
+ImpactRadius                                          2850 -> 5000
+HeightToExplodeMeter                                    50 -> 250
+DamageDelaySpreadSpeed                                 450 -> 1000
+MaxLoadedCount                                             -> 8
+
+MOBILITY
+InitialSpeed                                      1388,889 -> 0
+LoadTime                                              10,5 -> 12
+SpawnAngleLimit                                         60 -> 100
+
+COLLISION
+OnCollisionParticles                               FX_FAEB -> FX_ms17supsExplosion01
+OnConcreteCollisionParticle                        FX_FAEB -> FX_ms17supsExplosion01
+OnGlassCollisionParticle                           FX_FAEB -> FX_ms17supsExplosion01
+OnGroundCollisionParticle                          FX_FAEB -> FX_ms17supsExplosion01
+OnIceCollisionParticle                             FX_FAEB -> FX_ms17supsExplosion01
+OnSeaCollisionParticle                             FX_FAEB -> FX_ms17supsExplosion01
+
+SOUND
+SpecializedCollisionSound                    ExplosionFAEB -> IRBMExplosion
+
+CAMERA
+PlayCameraShakeImpactResponse_Type              BombImpact -> HeliosBombImpactTask
 ```
