@@ -2,9 +2,6 @@
 
 ### `Nimbus\Content\Blueprint\Player\Pawn`
 
-### ASF-X Shinden II
-`MaxHealth                    143 -> 275`
-
 ### A-10 Thunderbolt II
 `MaxHealth                    107 -> 300`
 
@@ -17,22 +14,7 @@
 ### Su-57
 `MaxHealth                    134 -> 250`
 
-### ADF-01
-`MaxHealth                    143 -> 325`
-
-### ADFX-01
-`MaxHealth                    143 -> 325`
-
-### X-02S
-`MaxHealth                    143 -> 300`
-
-### CFA-44
-`MaxHealth                    120 -> 300`
-
 ### EF2000 Typhoon
-`MaxHealth                    120 -> 140`
-
-### F-15S/MTD
 `MaxHealth                    120 -> 140`
 
 ### F-35C Lightning II
@@ -50,5 +32,31 @@
 ### MiG-31B
 `MaxHealth                    160 == 300`
 
+### F-15S/MTD
+`MaxHealth                    120 -> 225`
+
 ### Su-47
 `MaxHealth                    116 == 225`
+
+# S-Tier
+
+### ADFX-01
+`MaxHealth                    143 -> 300`
+
+### ADF-01
+`MaxHealth                    143 -> 325`
+
+### ADF-11F
+`MaxHealth                    143 -> 350`
+
+### X-02S
+`MaxHealth                    143 -> 275`
+
+### CFA-44
+`MaxHealth                    120 -> 275`
+
+### XFA-27`
+`MaxHealth                    143 -> 275`
+
+### ASF-X Shinden II
+`MaxHealth                    143 -> 325`
